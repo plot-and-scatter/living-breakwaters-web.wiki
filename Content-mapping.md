@@ -1,4 +1,8 @@
-### Intro text for:
+### Intro text
+
+Required lead text for each of the scenarios (e.g. on this screen):
+
+
 
 ### Mapping between scenarios and narratives
 
