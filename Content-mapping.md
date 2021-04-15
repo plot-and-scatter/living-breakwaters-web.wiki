@@ -3,6 +3,10 @@
 * Required lead text for each of the scenarios (text above the background on the full bleed screen)
 * Other text for the scenarios (introducing the map, the narrative, etc.)
 
+### Case study text + images?
+
+If applicable
+
 ### Narrative hotspots + text
 
 #### Critical Infrastructure
