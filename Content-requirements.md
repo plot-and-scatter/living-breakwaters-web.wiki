@@ -1,19 +1,19 @@
 ## Missing strategy illustrations
 
-##### Accommodate
+#### Accommodate
 
 * Evacuation Routes
 * Warning System
 
-##### Avoid
+#### Avoid
 
 * Protected Area Zoning
 
-##### Protect
+#### Protect
 
 All accounted for.
 
-##### Retreat
+#### Retreat
 
 * Development Permits
 * Foreshore Tenure
