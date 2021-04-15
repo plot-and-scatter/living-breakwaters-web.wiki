@@ -36,16 +36,11 @@ If applicable
 
 ### Mapping between scenarios and narratives
 
-#### Scenarios
+How to match these to each other?
 
-* Critical Infrastructures & Cascading Effects
-* Coastal Habitat Squeeze
-* Emergency Preparedness
-* Food Security
-
-#### Narratives
-
-* Critical Infrastructure
-* Waste & Electricity
-* Community Vulnerability
-* Food Security
+| Scenarios      | Narratives |
+|:---------------|:----------------|
+| Critical Infrastructures & Cascading Effects | Critical Infrastructure |
+| Coastal Habitat Squeeze | Waste & Electricity |
+| Emergency Preparedness | Community Vulnerability |
+| Food Security | Food Security |
